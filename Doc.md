@@ -18,6 +18,10 @@ Basado en LZ77.
 Es más efectivo que el zip en la tasa de compresión, por la [compresión sólidad](#item1) 
 Funcionamiento en el video de EzeSoler, todo el crédito a él. [Aquí](https://www.youtube.com/watch?v=y3xSuPDvpOE)
 
+## LZMA(7zip)
+Está hecho a partir del LZ77.
+La gran diferencia es que es opensource.
+
 ## LZW(gif)
 
 ## LZ78
