@@ -11,6 +11,7 @@ Y cada uno de ellos usan algoritmos de compresión sin pérdida.
 
 # Tipos de algoritmos
 ## Algoritmo de Huffman(zip)
+Usa la Deflación cómo método para comprimir de descomprimir.
 Los zip están comprimidos usando este tipo de algoritmo. 
 
 ## Algoritmo LZSS(rar)
