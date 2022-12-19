@@ -28,10 +28,3 @@ Funcionamiento en el video de EzeSoler, todo el crédito a él. [Aquí](https://
 Compresión sólida: comprime todos los archivos seleccionados en uno solo 
 
 
-# Bibliografía
-Video sobre el funcionamiento de la compresión + explicación del algoritmo LZ77.
-https://www.youtube.com/watch?v=y3xSuPDvpOE
-
-Más documentación
-https://es.wikipedia.org/wiki/Algoritmo_de_compresi%C3%B3n_sin_p%C3%A9rdida
-
