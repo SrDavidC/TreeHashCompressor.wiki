@@ -36,29 +36,31 @@ La gran diferencia es que es opensource.
 ## LZ78
 
 # Ejemplo de compresión:
-That Sam-I-Am!
-That Sam-I-Am!
-I do not like that Sam-I-Am!
-Do you like green eggs and ham?
-I do not like them, Sam-I-Am!
-I do not like green eggs and ham!
-Would you like them here or there?
-I would not like them here or there.
-I would not like them anywhere.
-I do not like green eggs and ham.
-I do not like them, Sam-I-Am.
+_uncompressed_
+
+That Sam-I-Am! <br>
+That Sam-I-Am! <br>
+I do not like that Sam-I-Am! <br>
+Do you like green eggs and ham? <br>
+I do not like them, Sam-I-Am! <br>
+I do not like green eggs and ham! <br>
+Would you like them here or there? <br>
+I would not like them here or there. <br> 
+I would not like them anywhere. <br>
+I do not like green eggs and ham. <br>
+I do not like them, Sam-I-Am. <br>
 
 Total Characters = 322
 
 Compressed
 
-1=hat
-2=Sam-I-Am
-3=I do not like
-4=green eggs and ham
-5=you like
-6=here or there
-7=I would not like them
+1=hat <br>
+2=Sam-I-Am <br>
+3=I do not like <br> 
+4=green eggs and ham <br> 
+5=you like <br> 
+6=here or there <br> 
+7=I would not like them <br>
 
 T1 2!
 T1 2!
