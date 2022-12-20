@@ -26,3 +26,6 @@ https://sites.google.com/site/compactamos/º
 
 Hpp sobre algortimos de compresión: 
 https://github.com/glampert/compression-algorithms
+
+Huffman Compression Algorithm, with graphics:
+https://www.cprogramming.com/tutorial/computersciencetheory/huffman.html 
