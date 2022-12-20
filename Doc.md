@@ -36,7 +36,8 @@ La gran diferencia es que es opensource.
 ## LZ78
 
 # Ejemplo de compresión:
-_uncompressed_
+
+**_uncompressed_**
 
 That Sam-I-Am! <br>
 That Sam-I-Am! <br>
@@ -52,7 +53,7 @@ I do not like them, Sam-I-Am. <br>
 
 Total Characters = 322
 
-Compressed
+_**Compressed**_
 
 1=hat <br>
 2=Sam-I-Am <br>
@@ -62,22 +63,22 @@ Compressed
 6=here or there <br> 
 7=I would not like them <br>
 
-T1 2!
-T1 2!
-3 t1 2!
-Do 5 4?
-3 4!
-Would 5 them 6?
-7 6.
-7 anywhere.
-3 4.
-3 them, 2.
+T1 2! <br>
+T1 2! <br>
+3 t1 2! <br>
+Do 5 4? <br>
+3 4! <br>
+Would 5 them 6? <br>
+7 6. <br>
+7 anywhere. <br>
+3 4. <br> 
+3 them, 2. <br>
 
-Total Characters = 186.
+Total Characters = 186. <br>
 
-Compression rate = 58%. Would almost certainly get much better as you go throughout the story
+Compression rate = 58%. Would almost certainly get much better as you go throughout the story <br>
 
-Source: https://www.quora.com/How-does-an-RAR-file-work - Ethiel Garcia
+Source: https://www.quora.com/How-does-an-RAR-file-work - Ethiel Garcia <br>
 
 
 # Apéndice
