@@ -1,5 +1,0 @@
-_**Lossless Compression:**_ Removes bits by locating and removing statistical redundancies. Because of this technique, no information is actually removed. Lossless compression will often have a smaller compression ratio, with the benefit of not losing any data in the file. This is often very important when needing to maintain absolute quality, as with database information or professional media files. Formats such as FLAC and PNG offer lossless compression options.
-
-_**Lossy Compression:**_ Lowers size by deleting unnecessary information, and reducing the complexity of existing information. Lossy compression can achieve much higher compression ratios, at the cost of possible degradation of file quality. JPEG offers lossy compression options, and MP3 is based on lossy compression.
-
-Source: https://www.barracuda.com/support/glossary/data-compression#:~:text=About%20Data%20Compression-,What%20is%20Data%20Compression%3F,bits%20than%20the%20original%20representation.
