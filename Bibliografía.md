@@ -1,3 +1,5 @@
+# Bibliografía:
+
 Cryptografia:       
 https://doc.lagout.org/network/3_Cryptography/CRC%20Press%20-%20Handbook%20of%20applied%20Cryptography.pdf
 
@@ -21,3 +23,6 @@ https://www.youtube.com/watch?v=IY9Nv85OXh4&t=857s
 
 Información sobre técnicas de compactación:
 https://sites.google.com/site/compactamos/º
+
+Hpp sobre algortimos de compresión: 
+https://github.com/glampert/compression-algorithms
